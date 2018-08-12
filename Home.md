@@ -15,6 +15,7 @@ results from integration testing
 * mocha
 * chai
 * sinon
+
 results from testing front end
 ![](https://imgur.com/sz15k80)
 
@@ -22,6 +23,6 @@ results from testing front end
 * mocha
 * chai
 
-**results from testing account creation**
+results from testing account creation**
 ![](https://imgur.com/MUT7hfp)
 
