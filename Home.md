@@ -23,7 +23,5 @@ results from testing front end
 * chai
 
 **results from testing account creation**
-* mocha
-* chai
 ![](https://imgur.com/MUT7hfp)
 
